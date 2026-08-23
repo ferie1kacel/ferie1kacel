@@ -2,7 +2,7 @@
 
 # Hi, I'm Feriel 👋
 
-<img src="assets/main.gif" width="180" />
+<img src="main.gif" width="180" />
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=EC4899&center=true&vCenter=true&width=500&lines=Cybersecurity+Master's+Student;Cloud+Engineering+Enthusiast;Automating+Threat+Detection)
 
