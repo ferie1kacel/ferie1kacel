@@ -14,12 +14,12 @@
 
 ## 💗 About Me
 
-- 🎓 Master's student in **Cybersecurity** 
-- ☁️ **Cloud engineering** enthusiast
-- 🤖 Love **automating threat detection** — I build ML-powered security tools (IDS, phishing classifiers)
-- 🚀 Looking for a **cybersecurity internship in 2026**
-- 🏁 I do CTFs in my free time
-- 🏋️ Off the keyboard: gym and cooking
+- 🎓 **Master's student in Cybersecurity** 
+- ☁️ **Cloud engineering enthusiast**
+- 🤖 **Love automating threat detection I build ML-powered security tools (IDS, phishing classifiers)**
+- 🚀 **Looking for a cybersecurity internship in 2026**
+- 🏁 **I do CTFs in my free time**
+- 🏋️ **Off the keyboard: gym and cooking**
 
 </td>
 <td width="30%" align="center">
