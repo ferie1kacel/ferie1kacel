@@ -1,16 +1,89 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ferie1kacel/ferie1kacel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Feriel 👋
 
-Here are some ideas to get you started:
+<img src="assets/main.gif" width="180" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=EC4899&center=true&vCenter=true&width=500&lines=Cybersecurity+Master's+Student;Cloud+Engineering+Enthusiast;Automating+Threat+Detection)
+
+</div>
+
+<br>
+
+## 💗 About Me
+
+- 🎓 Master's student in **Cybersecurity** 
+- ☁️ **Cloud engineering** enthusiast
+- 🤖 Love **automating threat detection** 
+- 🚀 Looking for a **cybersecurity internship in 2026**
+- 🏁 I do CTFs in my free time
+- 🏋️ Off the keyboard: gym and cooking
+
+<br>
+
+## 🧰 Skills
+
+**Security:** OWASP Top 10 · Web Security Audits · MITM Detection · Advanced Cryptography · CTF
+
+**Cloud & Infra:** Docker · Kubernetes · OpenStack · KVM · Server Administration
+
+**ML & Data:** Python · TensorFlow · OpenCV · Data Science
+
+**Development:** HTML · CSS · JavaScript · React · Nodejs . PHP · Flask · C · SQL · MongoDB
+
+<br>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🛡️ [ML Intrusion Detection](https://github.com/ferie1kacel/ml-intrusion-detection-fastapi)
+SMOTE-balanced Random Forest on CIC-IDS-2017, with full EDA and clustering validation
+
+</td>
+<td width="50%">
+
+### 📧 [Phishing Email Detection](https://github.com/ferie1kacel/phishing-email-detection)
+Flask API classifying emails as phishing/legitimate — TF-IDF + engineered features, SVM
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🎙️ [Voice Authentication](https://github.com/ferie1kacel/voice-auth)
+Speaker verification using SpeechBrain's ECAPA-TDNN and cosine similarity
+
+</td>
+<td width="50%">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 📜 Certifications
+
+![CCNA1](https://img.shields.io/badge/CCNA_1-Completed-F9A8D4?style=flat-square)
+![CCNA2](https://img.shields.io/badge/CCNA_2-Completed-F9A8D4?style=flat-square)
+![Cloud Practitioner](https://img.shields.io/badge/Cloud_Practitioner-In_Progress-EC4899?style=flat-square)
+![eJPT](https://img.shields.io/badge/eJPT-In_Progress-EC4899?style=flat-square)
+
+<br>
+
+
+
+<br>
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-EC4899?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Email-F472B6?style=for-the-badge&logo=gmail&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-DB2777?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+
+</div>
