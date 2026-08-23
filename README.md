@@ -2,22 +2,33 @@
 
 # Hi, I'm Feriel 👋
 
-<img src="main.gif" width="180" />
-
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=EC4899&center=true&vCenter=true&width=500&lines=Cybersecurity+Master's+Student;Cloud+Engineering+Enthusiast;Automating+Threat+Detection)
 
 </div>
 
 <br>
 
+<table width="100%">
+<tr>
+<td width="70%" valign="top">
+
 ## 💗 About Me
 
 - 🎓 Master's student in **Cybersecurity** 
 - ☁️ **Cloud engineering** enthusiast
-- 🤖 Love **automating threat detection** 
+- 🤖 Love **automating threat detection** — I build ML-powered security tools (IDS, phishing classifiers)
 - 🚀 Looking for a **cybersecurity internship in 2026**
 - 🏁 I do CTFs in my free time
 - 🏋️ Off the keyboard: gym and cooking
+
+</td>
+<td width="30%" align="center">
+
+<img src="main.gif" width="220" />
+
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -29,7 +40,7 @@
 
 **ML & Data:** Python · TensorFlow · OpenCV · Data Science
 
-**Development:** HTML · CSS · JavaScript · React · Nodejs . PHP · Flask · C · SQL · MongoDB
+**Development:** HTML · CSS · JavaScript · React · PHP · Flask · C · SQL · MongoDB
 
 <br>
 
@@ -56,10 +67,7 @@ Flask API classifying emails as phishing/legitimate — TF-IDF + engineered feat
 ### 🎙️ [Voice Authentication](https://github.com/ferie1kacel/voice-auth)
 Speaker verification using SpeechBrain's ECAPA-TDNN and cosine similarity
 
-</td>
-<td width="50%">
 
-</td>
 </tr>
 </table>
 
